@@ -11,3 +11,5 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 [Hardware set up]
 <br>
 [Software set up]
+
+[Troubleshooting]
