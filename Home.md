@@ -6,7 +6,7 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 # TABLE OF CONTENTS 
 ↳ These will each have individual pages eventually.
 
-[Required Hardware]
+[Required Hardware](https://github.com/kmgmore/-TEST-/wiki/Required-Hardware)
 <br>
 [Hardware set up]
 <br>
