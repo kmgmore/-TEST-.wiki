@@ -1,0 +1,5 @@
+[Talescale]
+[Filebrowser]
+[Remote Video Streaming]
+[Pytorch]
+[Clone SD Card]
