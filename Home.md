@@ -13,3 +13,7 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 [Software set up]
 
 [Troubleshooting]
+<br>
+[Downloads]
+<br>
+[Instruction guides]
