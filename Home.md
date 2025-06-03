@@ -10,10 +10,10 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 <br>
 [Set-up Guides](https://github.com/kmgmore/-TEST-/wiki/Hardware-Setup)
 <br>
-[Build Guides]
+[Build Guides](https://github.com/kmgmore/-TEST-/wiki/Build-Guide)
 <br>
-[Downloads]
+[Downloads](https://github.com/kmgmore/-TEST-/wiki/Downloads)
 <br>
 [Troubleshooting](https://github.com/kmgmore/-TEST-/wiki/Troubleshooting)
 <br>
-[References and Helpful Resources]
+[References and Helpful Resources](https://github.com/kmgmore/-TEST-/wiki/References)
