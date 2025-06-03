@@ -9,9 +9,11 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 [Required Hardware](https://github.com/kmgmore/-TEST-/wiki/Required-Hardware)
 <br>
 [Set-up Guides](https://github.com/kmgmore/-TEST-/wiki/Hardware-Setup)
-
+<br>
+[Build Guides]
+<br>
 [Downloads]
 <br>
-[Troubleshooting]
+[Troubleshooting](https://github.com/kmgmore/-TEST-/wiki/Troubleshooting)
 <br>
 [References and Helpful Resources]
