@@ -8,7 +8,7 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 
 [Required Hardware](https://github.com/kmgmore/-TEST-/wiki/Required-Hardware)
 <br>
-[Set-up Guides](https://github.com/kmgmore/-TEST-/wiki/Hardware-Setup)
+[Set-up Guides](https://github.com/kmgmore/-TEST-/wiki/Setup-Guides)
 <br>
 [Build Guides](https://github.com/kmgmore/-TEST-/wiki/Build-Guide)
 <br>
