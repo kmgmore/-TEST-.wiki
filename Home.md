@@ -16,4 +16,4 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 <br>
 [Downloads]
 <br>
-[Instruction guides]
+[References and Helpful Resources]
