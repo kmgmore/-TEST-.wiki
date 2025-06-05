@@ -10,7 +10,7 @@ We recommend a background in basic Linux, electronics, and computer troubleshoot
 <br>
 [Set-up Guides](https://github.com/kmgmore/-TEST-/wiki/Setup-Guides)
 <br>
-[Build Guides](https://github.com/kmgmore/-TEST-/wiki/Build-Guide)
+[Instructions](https://github.com/kmgmore/-TEST-/wiki/Instructions)
 <br>
 [Downloads](https://github.com/kmgmore/-TEST-/wiki/Downloads)
 <br>
