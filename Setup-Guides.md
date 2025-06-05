@@ -13,6 +13,8 @@
 <summary>[WittyPi 4]</summary>
 <br>
 
+[Optical Camera](https://github.com/kmgmore/-TEST-/wiki/Optical-Camera)
+
 > Solder a 7-pin male header onto the P3 connector along the edge of the WittyPi 4 board. This header will be used to supply power to the mDot module.
 </details>
 
